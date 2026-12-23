@@ -56,6 +56,8 @@ def to_telegram_html(md: str) -> str:
             s = f"<b>{s.lstrip('#').strip()}</b>"
         elif s.startswith(("- ", "* ")):
             s = "• " + s[2:]
+            if out and out[-1].startswith("• "):
+                out.append("")            # blank line between items, easier to read
         if s == "" and (not out or out[-1] == ""):
             continue                      # no double blank lines
         out.append(s)
