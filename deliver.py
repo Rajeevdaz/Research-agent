@@ -49,11 +49,13 @@ def to_telegram_html(md: str) -> str:
         s = BOLD_RE.sub(r"<b>\1</b>", s)
         s = re.sub(r"(?<![\w*])_(.+?)_(?![\w*])", r"<i>\1</i>", s)
         if s.startswith("# "):
-            s = f"<b>{s[2:]}</b>"
+            out += [f"<b><u>{s[2:]}</u></b>", ""]   # title, underlined, then a blank line
+            continue
         elif s.startswith("## ") or s.startswith("### "):
             if out and out[-1] != "":
                 out.append("")
-            s = f"<b>{s.lstrip('#').strip()}</b>"
+            out += [f"<b><u>{s.lstrip('#').strip()}</u></b>", ""]   # section heading + blank line
+            continue
         elif s.startswith(("- ", "* ")):
             s = "• " + s[2:]
             if out and out[-1].startswith("• "):
