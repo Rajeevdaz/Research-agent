@@ -1,34 +1,34 @@
 # ☀️ AI Brief – 2026-12-23
 
 ## 🔥 Top stories
-- **Mistral Discovery puts frontier AI in scientists’ hands** – Mistral releases a model aimed at research use. [Read](https://mistral.ai/news/mistral-discovery/)  
-- **OpenAI updates its safety‑case process** – New details on how OpenAI builds and audits safety cases. [Read](https://openai.com/index/openai-safety-cases-update/)  
-- **Claude Opus 5.6 now defaults to data retention** – Anthropic’s latest Claude version stores user data by default. [Read](https://claude.com/changelog/claude-opus-5-6-data-retention)  
-- **Google gets Gemini back to the frontier** – Gemini model receives post‑training improvements for advanced QA. [Read](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)  
-- **Anthropic’s Crypto‑Notes released on GitHub** – Open‑source repo for cryptographic research notes. [Read](https://github.com/anthropics/crypto-notes)
+- **Mistral Discovery puts frontier AI in scientists’ hands** – Mistral releases a platform for research use. [Read](https://mistral.ai/news/mistral-discovery/)  
+- **Claude Opus 5.6 now defaults to data retention** – Anthropic’s latest model keeps conversation data unless turned off. [Read](https://claude.com/changelog/claude-opus-5-6-data-retention)  
+- **OpenRouter launches “Verified ZDR”** – New verification layer for zero‑day response models. [Read](https://openrouter.ai/blog/announcements/verified-zdr/)  
+- **Google reports Gemini back to the frontier** – Gemini model updated with post‑training QA improvements. [Read](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)  
+- **Anthropic’s Crypto‑Notes released on GitHub** – Open‑source notes on cryptographic best practices. [Read](https://github.com/anthropics/crypto-notes)  
 
 ## 🛠 New tools & launches
-- **OpenRouter “Verified ZDR”** – Adds a verification layer for zero‑day response models. [Read](https://openrouter.ai/blog/announcements/verified-zdr/)  
-- **Cognition’s Devin AI coding agent on iPhone/iPad** – Write, review, and merge code from mobile. [Read](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)  
+- **Claude Opus 5.6** – Conversational model with built‑in data‑retention; demo prompting limits. [Read](https://claude.com/changelog/claude-opus-5-6-data-retention)  
+- **Verified ZDR (OpenRouter)** – Verified zero‑day response model for security‑focused apps. [Read](https://openrouter.ai/blog/announcements/verified-zdr/)  
+- **Cognition Devin for iPhone/iPad** – AI coding agent that can review PRs and merge code from mobile. [Read](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)  
 - **Meta Muse Network** – Muse agents can now talk directly to friends’ agents to coordinate plans. [Read](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)  
-- **Amazon Instinct AI shopping assistant** – Instinct brings Amazon product catalog to iMessage/RCS chats. [Read](https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/)  
-- **Claude Opus 5.6 prompting guide** – Anthropic publishes best‑practice prompts for the new model. [Read](https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/)
+- **Instinct AI shopping assistant** – Amazon catalog exposed to Instinct’s iMessage/RCS AI for product recommendations. [Read](https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/)  
 
 ## 📄 Research & open source
-- **AlienLab benchmark** – Tests AI agents’ ability to discover counterfactual scientific laws. [Read](https://huggingface.co/papers/2612.37602)  
-- **Video‑CER** – Annotation‑free method for grounded video QA using counterfactual evidence rewards. [Read](https://huggingface.co/papers/2612.16076)  
-- **Recursive self‑improvement paper** – Analyzes kernel‑optimization loops in coding agents. [Read](https://huggingface.co/papers/2612.33075)  
-- **Mira‑Action** – Introduces canonical visual action maps for robotic world models. [Read](https://huggingface.co/papers/2612.36781)  
-- **Contrastive Self‑Distillation from User Feedback** – Leverages implicit user corrections to improve LLMs. [Read](https://huggingface.co/papers/2612.35151)
+- **AlienLab benchmark** – Tests AI agents’ ability to discover counter‑factual scientific laws in 3D labs. [Read](https://huggingface.co/papers/2612.37602)  
+- **Recursive self‑improvement in kernel optimization** – Analyzes why coding agents stall on hardware bottlenecks. [Read](https://huggingface.co/papers/2612.33075)  
+- **Video‑CER** – Annotation‑free video QA using counterfactual evidence rewards. [Read](https://huggingface.co/papers/2612.16076)  
+- **Mira‑Action** – Aligns visual action maps with robotic world models via video diffusion priors. [Read](https://huggingface.co/papers/2612.36781)  
+- **Contrastive Self‑Distillation from User Feedback** – Leverages implicit user corrections to improve LLMs. [Read](https://huggingface.co/papers/2612.35151)  
 
 ## 💬 Community buzz
-- **Mistral Discovery debate** – Users discuss model openness vs. safety concerns. (HN 1427)  
-- **Claude Opus 5.6 data‑retention defaults** – Split opinions on privacy implications. (HN 644)  
-- **Ask HN: moving from Claude Code** – Community shares alternatives after Claude Code changes. (HN 1312)
+- **Mistral Discovery (1427 points)** – Users debate accessibility for non‑research labs and pricing model.  
+- **Claude Opus 5.6 data‑retention (644 points)** – Heated talk on privacy implications and opt‑out mechanisms.  
+- **Google Gemini update (356 points)** – Discussion centers on benchmark gains vs. real‑world utility.  
 
 ## 💡 Content ideas
-- **“Can you trust a model that keeps your data by default?”** – Reel  
-- **“How scientists are using Mistral Discovery today”** – Carousel  
-- **“Step‑by‑step: coding on your phone with Cognition’s Devin”** – X thread  
-- **“Meta’s Muse Network: AI agents planning your weekend”** – Reel  
-- **“What’s new in OpenAI safety cases? A quick rundown”** – Post
+- **“Can you trust AI that keeps your chats?”** – Reel breaking down Claude Opus 5.6 retention.  
+- **“Frontier AI for scientists: what Mistral Discovery really offers”** – Carousel of feature highlights.  
+- **“Zero‑day response verified: testing OpenRouter’s ZDR”** – X thread with live demo snippets.  
+- **“Code on the go: reviewing PRs with Cognition’s Devin”** – Short video tutorial.  
+- **“Meta Muse Network: coordinating trips with AI friends”** – Post showing step‑by‑step setup.
