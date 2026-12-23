@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+#  Research Agent – settings you can edit without touching code
+#  To change niche: edit this file + prompts/brief.md. Nothing else.
+# ─────────────────────────────────────────────────────────────
+
+# ── Your brief ────────────────────────────────────────────────
+brief:
+  title: "☀️ AI Brief"                    # heading of every brief (e.g. "🩺 Health Brief")
+  topic: "AI tools and the AI industry"  # what the brief is about (used as a backup description)
+
+window_hours: 24          # only keep items from the last N hours
+timezone: Asia/Kolkata    # used for the brief's date
+
+# ── Sources (all free, no keys needed) ────────────────────────
+hackernews:
+  enabled: true
+  min_points: 40
+  queries: [AI, LLM, GPT, OpenAI, Anthropic, Claude, Gemini, DeepSeek, Llama, "open source model", agent]
+
+rss:
+  enabled: true
+  feeds:
+    OpenAI: https://openai.com/news/rss.xml
+    Google AI: https://blog.google/technology/ai/rss/
+    Google DeepMind: https://deepmind.google/blog/rss.xml
+    Hugging Face Blog: https://huggingface.co/blog/feed.xml
+    TechCrunch AI: https://techcrunch.com/category/artificial-intelligence/feed/
+    The Verge AI: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    Product Hunt AI: https://www.producthunt.com/feed?category=artificial-intelligence
+    Simon Willison: https://simonwillison.net/atom/everything/
+    The Decoder: https://the-decoder.com/feed/
+    Ars Technica AI: https://arstechnica.com/ai/feed/
+    Wired AI: https://www.wired.com/feed/tag/ai/latest/rss
+    MIT Technology Review AI: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    MarkTechPost: https://www.marktechpost.com/feed/
+    Latent Space: https://www.latent.space/feed
+
+huggingface:
+  enabled: true
+  trending_models: 0       # 0 = don't collect trending models (no models section)
+  daily_papers: 10
+
+github:
+  enabled: true
+  topics: [llm, ai-agents, generative-ai]
+  created_within_days: 7
+  per_topic: 8
+
+# ── How many items of each source reach the AI (keeps Groq free tier happy) ──
+limits_per_source:
+  hackernews: 20
+  rss: 35
+  hf_papers: 6
+  github: 8
+
+# ── Groq (writes the brief). Needs the GROQ_API_KEY secret. ────
+groq:
+  model: "openai/gpt-oss-120b"       # if Groq retires it, the agent picks another automatically
+  fallback_model: "openai/gpt-oss-20b"
+  max_output_tokens: 5000
+  reasoning_effort: low             # gpt-oss models: less thinking = more room for the brief
+  temperature: 0.2
+
+# ── Telegram delivery. Needs TELEGRAM_TOKEN + TELEGRAM_CHAT_ID secrets. ──
+telegram:
+  enabled: true      # silently skipped if the secrets are missing
